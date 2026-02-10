@@ -3,18 +3,14 @@
 This repository contains code supporting our Paper "Discovering Stratified Learning Strategies for Student Subgroups with Exceptional Study Behavior: More Finegrained Significance Categories in Regression Models".
 
 ## Overview
-This code conducts Beam Search Subgroup Discovery on public and private datasets (containing student learning behaviour and performance) and detects false group discovered with the use of linear regression.
+This code conducts Beam Search Exceptional Model Mining on public and private datasets (containing student learning behaviour and performance) and detects false group discovered with the use of linear regression.
 
 ## Dataset 
-To conduct our tests we use both private and public datasets. The public dataset for mathematics and portuguese course is 10.24432/C5TG7T (DOI). The private datasets will be published in future upon acceptance of the paper
+To conduct our tests we use both private and public datasets. The public dataset for mathematics and portuguese course can be found at 10.24432/C5TG7T (DOI). The private datasets will be published in future upon acceptance of the paper.
 
 ## File structure
 ```
 EMM_Group_4/
-├── Data/                             # Folder with public dataset
-├── data/                             # Folder with private dataset
-├── figures/                          # Generated figures (created at run-time)
-├── results/                          # Generated outputs (created at run-time)
 ├── dfd_ss.py                         # Entry point for distribution-free discovery for portuguese and mathematics public data.
 ├── Experiment_calculus.py            # Main entry point for calculus private data: split data, train global model, mine/evaluate subgroups, write results
 ├── Experiment_FDA.py                 # Main entry point for data analytics private data: split data, train global model, mine/evaluate subgroups, write results
